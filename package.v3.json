@@ -1,0 +1,28 @@
+{
+  "SiqiStage": {
+    "name": "思齐表情演出",
+    "description": "整场到期后召回，按可用库存与舞台格自动再次演出。",
+    "labels": "站点",
+    "version": "0.1.0",
+    "icon": "Moviepilot_A.png",
+    "author": "LHW",
+    "level": 1,
+    "system_version": ">=3.0.0",
+    "history": {
+      "v0.1.0": "首个测试版，默认仅预览。"
+    }
+  },
+  "SiqiShow": {
+    "name": "思齐抢曝光",
+    "description": "收取本人到期玩偶，优先自己的展柜，再随机匹配外展。",
+    "labels": "站点",
+    "version": "0.1.0",
+    "icon": "Moviepilot_A.png",
+    "author": "LHW",
+    "level": 1,
+    "system_version": ">=3.0.0",
+    "history": {
+      "v0.1.0": "首个测试版，默认仅预览。"
+    }
+  }
+}
